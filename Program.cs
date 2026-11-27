@@ -18,7 +18,7 @@ namespace EXAMEN4
             var reglas = new List<(string Id, int Prio, string[] Ant, string[] Cons)>
             {
                 ("R1",65, new[]{"TARJETA_VALIDA","HUELLA_COINCIDE"}, new[]{"IDENTIDAD_CONFIRMADA"}),
-                ("R2",80, new[]{"IDENTIDAD_CONFIRMADA","HORARIO_LABOR" },new[]{"ACCESO_CONCEDIDO" }),
+                ("R2",80, new[]{"IDENTIDAD_CONFIRMADA","HORARIO_LABORAL" },new[]{"ACCESO_CONCEDIDO" }),
                 ("R3",90, new[]{"ACCESO_CONCEDIDO" },new[]{"REGISTRAR_BITACORA" }),
                 ("R4",85, new[]{"IDENTIDAD_CONFIRMADA","-HORARIO_LABORAL","-ACOMPANANTE_AUTORIZADO" },new[]{"DENEGAR_Y_BLOQUEAR" }),
             };
